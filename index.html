@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>StackBank • Digital Banking</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome 6 - NEW ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- INITIALIZATION OVERLAY -->
+    <div id="init-overlay" class="init-hidden">
+        <div class="init-card">
+            <div class="init-spinner">
+                <i class="fas fa-layer-group"></i>
+            </div>
+            <h2>initializing stackly</h2>
+            <div class="init-progress">
+                <div class="init-progress-bar" id="progressBar"></div>
+            </div>
+            <p class="init-sec">~ 1.0 - 1.5 sec ~</p>
+        </div>
+    </div>
+
+    <!-- 404 MODAL -->
+    <div id="error404-modal" class="error-modal">
+        <div class="error-content">
+            <div class="error-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span>404</span>
+            </div>
+            <h3>PAGE NOT FOUND</h3>
+            <p>The resource you requested does not exist or has been moved.</p>
+            <button id="closeErrorBtn" class="error-btn">
+                <i class="fas fa-arrow-left"></i> GO BACK
+            </button>
+        </div>
+    </div>
+
+    <div class="site-wrapper">
+        <!-- HEADER -->
+        <header>
+            <div class="nav-container">
+                <div class="logo-area">
+                    <a href="#" id="stacklyLogo" class="stackly-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-stack-overflow"></i>
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-stack">STACK</span>
+                            <span class="logo-ly">LY</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- NAVIGATION -->
+                <nav class="primary-nav">
+                    <ul class="nav-links">
+                        <li><button class="nav-btn active" data-section="hero"><i class="fas fa-home"></i> Home</button></li>
+                        <li><button class="nav-btn" data-section="smart-savings"><i class="fas fa-piggy-bank"></i> Savings</button></li>
+                        <li><button class="nav-btn" data-section="everyday-banking"><i class="fas fa-university"></i> Banking</button></li>
+                        <li><button class="nav-btn" data-section="easy-credit"><i class="fas fa-credit-card"></i> Credit</button></li>
+                        <li><button class="nav-btn" data-section="wealth-mgt"><i class="fas fa-chart-line"></i> Wealth</button></li>
+                        <li><button class="nav-btn" data-section="about"><i class="fas fa-info-circle"></i> About</button></li>
+                        <li><button class="nav-btn" data-section="locker"><i class="fas fa-lock"></i> Locker</button></li>
+                        <li><button class="nav-btn" data-section="services"><i class="fas fa-concierge-bell"></i> Services</button></li>
+                        <li><button class="nav-btn" data-section="faq"><i class="fas fa-question-circle"></i> FAQ</button></li>
+                    </ul>
+                </nav>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT - ALL SECTIONS -->
+        <main id="mainContent">
+            <div class="home-page">
+                
+                <!-- HERO SECTION -->
+                <section id="hero" class="scroll-section">
+                    <div class="hero-section">
+                        <div class="hero-content">
+                            <span class="section-tag"><i class="fas fa-bolt"></i> WELCOME TO STACKLY</span>
+                            <h1>Next-Generation Digital Banking for Everyone</h1>
+                            <p class="section-description">Experience secure, fast, and intelligent banking solutions designed to empower your financial journey. Join millions who trust Stackly.</p>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">5M+</span>
+                                    <span class="stat-label">Active Users</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">₹10B+</span>
+                                    <span class="stat-label">Transactions</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">99.9%</span>
+                                    <span class="stat-label">Uptime</span>
+                                </div>
+                            </div>
+                            <div class="button-wrapper">
+                                <button class="primary-btn fake-nav">
+                                    Get Started <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="section-media">
+                            <img src="https://images.pexels.com/photos/7652186/pexels-photo-7652186.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop&fm=webp" 
+                                 alt="Digital Banking" 
+                                 loading="lazy" 
+                                 class="feature-img">
+                            <div class="image-overlay">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>RBI Approved</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SMART SAVINGS -->
+                <section id="smart-savings" class="scroll-section">
+                    <div class="section-container">
+                        <div class="section-grid">
+                            <div class="section-text">
+                                <span class="section-tag"><i class="fas fa-tag"></i> SMART SAVINGS</span>
+                                <h2>Secure Your Future with High-Interest Savings & Fixed Deposits</h2>
+                                <p>Grow your money safely with flexible savings accounts and high-return fixed deposits designed for stability, liquidity, and long-term goals. Get up to 7.5% interest rate on Fixed Deposits.</p>
+                                <div class="feature-list">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Zero balance savings account</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Flexible FD tenure: 7 days to 10 years</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Loan against FD up to 90%</span>
+                                    </div>
+                                </div>
+                                <div class="button-wrapper">
+                                    <button class="primary-btn fake-nav">
+                                        Explore Savings <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="section-media">
+                                <img src="https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop&fm=webp" 
+                                     alt="Smart Savings" 
+                                     loading="lazy" 
+                                     class="feature-img">
+                                <div class="image-overlay">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>FD Rates: 7.5%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EVERYDAY BANKING -->
+                <section id="everyday-banking" class="scroll-section">
+                    <div class="section-container">
+                        <div class="section-grid">
+                            <div class="section-text">
+                                <span class="section-tag"><i class="fas fa-bolt"></i> EVERYDAY BANKING</span>
+                                <h2>Simple, Secure & Digital Banking for Everyday Needs</h2>
+                                <p>Enjoy seamless account management, instant transfers, UPI payments, and secure digital banking services designed to make everyday transactions effortless and free.</p>
+                                <div class="feature-list">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Free IMPS, NEFT, RTGS transfers</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>UPI & AutoPay enabled</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Instant digital account opening</span>
+                                    </div>
+                                </div>
+                                <div class="button-wrapper">
+                                    <button class="primary-btn fake-nav">
+                                        Open an Account <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="section-media">
+                                <img src="https://images.pexels.com/photos/4968634/pexels-photo-4968634.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop&fm=webp" 
+                                     alt="Everyday Banking" 
+                                     loading="lazy" 
+                                     class="feature-img">
+                                <div class="image-overlay">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>24/7 Mobile Banking</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EASY CREDIT -->
+                <section id="easy-credit" class="scroll-section">
+                    <div class="section-container">
+                        <div class="section-grid">
+                            <div class="section-text">
+                                <span class="section-tag"><i class="fas fa-hand-holding-usd"></i> EASY CREDIT</span>
+                                <h2>Flexible Loan & Credit Solutions to Power Your Goals</h2>
+                                <p>From personal loans to business financing, access fast approvals, minimal documentation, and credit solutions tailored to your needs with competitive interest rates.</p>
+                                <div class="feature-list">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Instant personal loans up to ₹50L</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Business loans with flexible EMI</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Credit cards with 50-day interest free</span>
+                                    </div>
+                                </div>
+                                <div class="button-wrapper">
+                                    <button class="primary-btn fake-nav">
+                                        View Loan Options <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="section-media">
+                                <img src="https://images.pexels.com/photos/8293698/pexels-photo-8293698.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop&fm=webp" 
+                                     alt="Easy Credit" 
+                                     loading="lazy" 
+                                     class="feature-img">
+                                <div class="image-overlay">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Instant Approval</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- WEALTH MANAGEMENT -->
+                <section id="wealth-mgt" class="scroll-section">
+                    <div class="section-container">
+                        <div class="section-grid">
+                            <div class="section-text">
+                                <span class="section-tag"><i class="fas fa-chart-pie"></i> WEALTH MANAGEMENT</span>
+                                <h2>Invest Smarter with Expert-Driven Wealth Solutions</h2>
+                                <p>Build and manage your wealth with curated investment options, expert insights, and long-term strategies designed for consistent growth. Start with as low as ₹500.</p>
+                                <div class="feature-list">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Direct mutual funds - 0% commission</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Tax-saving ELSS funds</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Portfolio management services</span>
+                                    </div>
+                                </div>
+                                <div class="button-wrapper">
+                                    <button class="primary-btn fake-nav">
+                                        Start Investing <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="section-media">
+                                <img src="https://images.pexels.com/photos/6802048/pexels-photo-6802048.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop&fm=webp" 
+                                     alt="Wealth Management" 
+                                     loading="lazy" 
+                                     class="feature-img">
+                                <div class="image-overlay">
+                                    <i class="fas fa-trophy"></i>
+                                    <span>15% Avg Returns</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ABOUT US -->
+                <section id="about" class="scroll-section">
+                    <div class="section-container">
+                        <div class="about-container">
+                            <span class="section-tag"><i class="fas fa-building"></i> ABOUT US</span>
+                            <h2>Building the Future of Digital Payments</h2>
+                            <p class="about-description">We build secure, scalable digital payment solutions that empower businesses and customers to transact with confidence worldwide. Founded in 2020, we're now serving over 5 million happy customers.</p>
+                            <div class="about-features">
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-shield-haltered"></i>
+                                    </div>
+                                    <h3>Secure & Reliable</h3>
+                                    <p>Enterprise-grade security with continuous monitoring and encryption. ISO 27001 certified.</p>
+                                </div>
+                                <div class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <h3>Global Support</h3>
+                                    <p>24/7 customer support across regions to keep payments moving smoothly. Available in 10+ languages.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- LOCKER FACILITY -->
+                <section id="locker" class="scroll-section">
+                    <div class="section-container">
+                        <div class="locker-container">
+                            <span class="section-tag"><i class="fas fa-lock"></i> LOCKER FACILITY</span>
+                            <h2>Ultimate Locker Solution for Valuables</h2>
+                            <div class="locker-image-wrapper">
+                                <img src="https://images.pexels.com/photos/6119199/pexels-photo-6119199.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop&fm=webp" 
+                                     alt="Locker Facility" 
+                                     class="locker-image">
+                                <div class="locker-badge">
+                                    <i class="fas fa-shield"></i>
+                                    <span>Insured up to ₹50L</span>
+                                </div>
+                            </div>
+                            <p class="locker-description">Safe, secure, and affordable digital and physical locker facilities for your valuable documents, gold, and important assets. 24/7 access with biometric security.</p>
+                            <p class="locker-feature"><i class="fas fa-star"></i> Starting at just ₹499/month <i class="fas fa-star"></i></p>
+                            <div class="locker-features">
+                                <div class="locker-card">
+                                    <i class="fas fa-cubes"></i>
+                                    <span>3 Different Sizes Available</span>
+                                </div>
+                                <div class="locker-card">
+                                    <i class="fas fa-tags"></i>
+                                    <span>Flexible Rental Plans</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SERVICES -->
+                <section id="services" class="scroll-section">
+                    <div class="section-container">
+                        <div class="services-header">
+                            <span class="section-tag"><i class="fas fa-concierge-bell"></i> OUR SERVICES</span>
+                            <h2>Comprehensive Financial Solutions</h2>
+                        </div>
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-chart-simple"></i>
+                                </div>
+                                <h3>Financial Consulting</h3>
+                                <p>Expert financial advice for wealth management, retirement planning, and tax optimization.</p>
+                                <div class="service-btn-wrapper">
+                                    <button class="service-btn fake-nav">
+                                        Learn More <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <h3>Business Advisory</h3>
+                                <p>Strategic guidance to improve performance, manage risk, and support business growth.</p>
+                                <div class="service-btn-wrapper">
+                                    <button class="service-btn fake-nav">
+                                        Learn More <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-magnifying-glass-chart"></i>
+                                </div>
+                                <h3>Market Analysis</h3>
+                                <p>In-depth analysis of market trends, stock recommendations, and investment insights.</p>
+                                <div class="service-btn-wrapper">
+                                    <button class="service-btn fake-nav">
+                                        Learn More <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-umbrella"></i>
+                                </div>
+                                <h3>Financial Shield</h3>
+                                <p>Comprehensive insurance solutions for life, health, and asset protection.</p>
+                                <div class="service-btn-wrapper">
+                                    <button class="service-btn fake-nav">
+                                        Learn More <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FAQ -->
+                <section id="faq" class="scroll-section">
+                    <div class="section-container">
+                        <div class="faq-container">
+                            <span class="section-tag"><i class="fas fa-circle-question"></i> FAQ'S</span>
+                            <h2>Frequently Asked Questions</h2>
+                            <div class="faq-grid">
+                                <div class="faq-item">
+                                    <div class="faq-icon">
+                                        <i class="fas fa-circle-plus"></i>
+                                    </div>
+                                    <h4>How do I open a new account?</h4>
+                                    <p>Download our app or visit our website. Complete your KYC with Aadhaar and PAN, and get your account activated instantly.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <div class="faq-icon">
+                                        <i class="fas fa-circle-plus"></i>
+                                    </div>
+                                    <h4>How can I check my balance?</h4>
+                                    <p>Check your balance via mobile app, internet banking, missed call banking, ATM, or by calling our customer support.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <div class="faq-icon">
+                                        <i class="fas fa-circle-plus"></i>
+                                    </div>
+                                    <h4>Is online banking secure?</h4>
+                                    <p>Yes. We use 256-bit encryption, two-factor authentication, biometric login, and continuous fraud monitoring.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <div class="faq-icon">
+                                        <i class="fas fa-circle-plus"></i>
+                                    </div>
+                                    <h4>What are daily withdrawal limits?</h4>
+                                    <p>Savings account: ₹50,000/day at ATM, ₹2,00,000/day for online transfers. Premium accounts have higher limits.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- ===== FOOTER - BRAND NEW SOCIAL MEDIA ICONS ===== -->
+        <footer>
+            <div class="footer-container">
+                <div class="footer-grid">
+                    <!-- Company Info -->
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <a href="#" id="footerStacklyLogo" class="stackly-logo">
+                                <div class="logo-icon">
+                                    <i class="fas fa-stack-overflow"></i>
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <div class="logo-text">
+                                    <span class="logo-stack">STACK</span>
+                                    <span class="logo-ly">LY</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="company-details">
+                            <p><i class="fas fa-map-marker-alt"></i> Chinna Thirupathi, Salem - 636001</p>
+                            <p><i class="fas fa-envelope"></i> contact@stackly.bank</p>
+                            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Press</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Support</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Products -->
+                    <div class="footer-col">
+                        <h4>Products</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Savings Account</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Fixed Deposit</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Credit Cards</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Loans</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Locker Facility</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Policies -->
+                    <div class="footer-col">
+                        <h4>Policies</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Terms of Use</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Security</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Complaints</a></li>
+                            <li><a href="#" class="footer-link fake-nav"><i class="fas fa-chevron-right"></i> Disclaimer</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- ===== BRAND NEW SOCIAL MEDIA ICONS - 100% VISIBLE ===== -->
+                    <div class="footer-col">
+                        <h4>Connect With Us</h4>
+                        <div class="social-icons">
+                            <!-- WhatsApp -->
+                            <a href="#" class="social-icon fake-nav">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <!-- Telegram -->
+                            <a href="#" class="social-icon fake-nav">
+                                <i class="fab fa-telegram-plane"></i>
+                            </a>
+                            <!-- Signal -->
+                            <a href="#" class="social-icon fake-nav">
+                                <i class="fas fa-bell"></i>
+                            </a>
+                            <!-- Discord -->
+                            <a href="#" class="social-icon fake-nav">
+                                <i class="fab fa-discord"></i>
+                            </a>
+                        </div>
+                        <div class="newsletter">
+                            <p>Subscribe for updates</p>
+                            <div class="newsletter-form">
+                                <input type="email" placeholder="Your email address">
+                                <button class="newsletter-btn fake-nav">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Copyright -->
+                <div class="footer-bottom">
+                    <p><i class="far fa-copyright"></i> 2026 Stackly Financial. All rights reserved. | Chinna Thirupathi, Salem</p>
+                    <div class="footer-bottom-links">
+                        <a href="#" class="footer-bottom-link fake-nav">Sitemap</a>
+                        <span>|</span>
+                        <a href="#" class="footer-bottom-link fake-nav">Accessibility</a>
+                        <span>|</span>
+                        <a href="#" class="footer-bottom-link fake-nav">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
